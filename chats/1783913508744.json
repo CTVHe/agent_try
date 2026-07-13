@@ -1,0 +1,27 @@
+{
+  "id": "1783913508744",
+  "title": "A lot of features and shortcut...",
+  "messages": [
+    {
+      "role": "user",
+      "content": "A lot of features and shortcuts on the MBP that I was never exposed to on a normal PC .###features,方面是features，情感是什么",
+      "attachments": []
+    },
+    {
+      "role": "assistant",
+      "content": "根据提供的句子\"A lot of features and shortcuts on the MBP that I was never exposed to on a normal PC\"，可以看出说话者对于MBP（MacBook Pro）上的一些功能和快捷键感到好奇和兴奋，因为他们之前在普通的PC上从未接触过这些特性。因此，这段话表达的情感是积极的，带有一定的惊喜和探索新事物的兴趣。\n\n情感分析结果：积极/好奇/惊喜。",
+      "toolCalls": []
+    },
+    {
+      "role": "user",
+      "content": "把你关于这句话的答案用“正面”，“负面”，“中性”，之一表示，不要任何其他内容",
+      "attachments": []
+    },
+    {
+      "role": "assistant",
+      "content": "正面",
+      "toolCalls": []
+    }
+  ],
+  "createdAt": "2026-07-13T03:31:48.744Z"
+}

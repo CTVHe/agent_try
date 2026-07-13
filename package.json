@@ -1,0 +1,15 @@
+{
+  "name": "agent-ide",
+  "version": "1.0.0",
+  "description": "AI Coding Agent - 本地编程智能体",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.18",
+    "archiver": "^8.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}

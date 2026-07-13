@@ -1,0 +1,7 @@
+{
+  "apiKey": "1",
+  "apiBase": "http://10.28.17.240:8005",
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "projectDir": "./qwen_file",
+  "maxIterations": 20
+}
